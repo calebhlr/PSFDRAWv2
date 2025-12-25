@@ -1,0 +1,19 @@
+<main class="flex-1 bg-white h-full overflow-hidden">
+  @switch (currentView()) {
+    @case ('landing') {
+      <app-landing (enter)="navigate('home')"></app-landing>
+    }
+    @case ('home') {
+      <app-home (navigate)="navigate($event)"></app-home>
+    }
+    @case ('players') {
+      <app-player-list (navigate)="navigate($event)"></app-player-list>
+    }
+    @case ('draw-setup') {
+      <app-draw (navigate)="navigate($event)"></app-draw>
+    }
+    @default {
+      <app-landing (enter)="navigate('home')"></app-landing>
+    }
+  }
+</main>

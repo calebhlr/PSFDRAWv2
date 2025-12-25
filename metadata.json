@@ -1,0 +1,5 @@
+{
+  "name": "PSF Draw - Pelada Sem Fronteiras",
+  "description": "Gerador de times equilibrados para futebol, com gestão de jogadores e compartilhamento via WhatsApp.",
+  "requestFramePermissions": []
+}
